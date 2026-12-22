@@ -1,10 +1,7 @@
 import { defineConfig, mergeConfig } from "vite";
-import path from "path";
 import { svelte } from "@sveltejs/vite-plugin-svelte";
 
-export default ({ command }) => {
-  const isBuild = command === "build";
-
+export default () => {
   return defineConfig({
     plugins: [svelte()],
       define: {
@@ -21,12 +18,6 @@ export default ({ command }) => {
     },
     resolve: {
       alias: {
-        "@tezos-x/octez.connect-types": path.resolve(
-          path.resolve(),
-          `./node_modules/@tezos-x/octez.connect-types/dist/${
-          isBuild ? "esm" : "cjs"
-          }/index.js`
-        ),
         // polyfills
         "readable-stream": "vite-compatible-readable-stream",
         stream: "vite-compatible-readable-stream"
