@@ -17,8 +17,7 @@
     "vite-compatible-readable-stream": "^3.6.1"
   },
   "dependencies": {
-    "@tezos-x/octez.connect-types": "^4.8.3",
-    "@taquito/beacon-wallet": "^24.2.0",
-    "@taquito/taquito": "^24.2.0"
+    "@taquito/beacon-wallet": "^25.2.0",
+    "@taquito/taquito": "^25.2.0"
   }
 }
